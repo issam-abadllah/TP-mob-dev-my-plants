@@ -1,11 +1,12 @@
 {
   "expo": {
-    "name": "plant-diary",
+    "name": "Plant Diary",
     "slug": "plant-diary",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "scheme": "plantdiary",
+    "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
     },
@@ -20,6 +21,17 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Plant Diary reads your photos so you can choose a picture of your plant.",
+          "cameraPermission": "Plant Diary uses the camera to take a photo of your plant.",
+          "microphonePermission": false
+        }
+      ]
+    ]
   }
 }
